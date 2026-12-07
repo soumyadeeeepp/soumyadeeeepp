@@ -10,7 +10,6 @@
 
 - 📍 From **Kolkata, West Bengal**
 - 🚀 Founder of **Manual Solutions**
-- 🩺 Building **SparshScan**, a phone-camera check for early signs of leprosy
 
 ---
 
@@ -31,7 +30,6 @@
         <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe">
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
       </p>
-      <img src="assets/sparshscan-demo.png" alt="SparshScan: demo patients" width="49%"> <img src="assets/sparshscan-failure-lab.png" alt="SparshScan: Failure Lab, 12 of 12 checks pass" width="49%">
     </td>
   </tr>
   <tr>
