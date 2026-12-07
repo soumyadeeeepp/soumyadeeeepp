@@ -19,12 +19,12 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <img src="assets/sparshscan-banner.svg" alt="SparshScan: leprosy early warning from the face, eyes and a few questions" width="100%">
+      <a href="https://soumyadeeeepp.github.io/sparshscan-live/"><img src="assets/sparshscan-banner.svg" alt="SparshScan: leprosy early warning from the face, eyes and a few questions" width="100%"></a>
       <h3>SparshScan <img src="https://img.shields.io/badge/NEW-0F766E?style=flat-square" alt="New"></h3>
       <p>A phone-camera check for early signs of leprosy in the face and eyes: an eye that does not close fully, weakness on one side of the face, and thinning outer eyebrows. It asks a few simple questions built on the WHO cardinal signs, in English or Hindi, and gives a Low, Medium or High result with a next step, an owner and a deadline. It runs on the device, never saves a photo, and learns only from results that a doctor has confirmed.</p>
       <p>
-        <a href="mailto:soumyadeep.swapna@gmail.com?subject=SparshScan%20demo"><img src="https://img.shields.io/badge/Demo-on%20request-0F766E?style=flat-square" alt="Demo on request"></a>
-        <img src="https://img.shields.io/badge/Source-private-555555?style=flat-square&logo=github&logoColor=white" alt="Private repository">
+        <a href="https://soumyadeeeepp.github.io/sparshscan-live/"><img src="https://img.shields.io/badge/Live%20demo-open-0F766E?style=flat-square" alt="Live demo"></a>
+        <img src="https://img.shields.io/badge/built%20with-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Built with Claude">
         <img src="https://img.shields.io/badge/AI-on%20the%20device-0F766E?style=flat-square" alt="AI on the device">
         <img src="https://img.shields.io/badge/English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80-0F766E?style=flat-square" alt="English and Hindi">
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
