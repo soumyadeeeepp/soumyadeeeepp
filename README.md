@@ -10,12 +10,30 @@
 
 - 📍 From **Kolkata, West Bengal**
 - 🚀 Founder of **Manual Solutions**
+- 🩺 Building **SparshScan**, a phone-camera check for early signs of leprosy
 
 ---
 
 ### 🛠️ Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/sparshscan-banner.svg" alt="SparshScan: leprosy early warning from the face, eyes and a few questions" width="100%">
+      <h3>SparshScan <img src="https://img.shields.io/badge/NEW-0F766E?style=flat-square" alt="New"></h3>
+      <p>A phone-camera check for early signs of leprosy in the face and eyes: an eye that does not close fully, weakness on one side of the face, and thinning outer eyebrows. It asks a few simple questions built on the WHO cardinal signs, in English or Hindi, and gives a Low, Medium or High result with a next step, an owner and a deadline. It runs on the device, never saves a photo, and learns only from results that a doctor has confirmed.</p>
+      <p>
+        <a href="mailto:soumyadeep.swapna@gmail.com?subject=SparshScan%20demo"><img src="https://img.shields.io/badge/Demo-on%20request-0F766E?style=flat-square" alt="Demo on request"></a>
+        <img src="https://img.shields.io/badge/Source-private-555555?style=flat-square&logo=github&logoColor=white" alt="Private repository">
+        <img src="https://img.shields.io/badge/AI-on%20the%20device-0F766E?style=flat-square" alt="AI on the device">
+        <img src="https://img.shields.io/badge/English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80-0F766E?style=flat-square" alt="English and Hindi">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+      </p>
+      <img src="assets/sparshscan-demo.png" alt="SparshScan: demo patients" width="49%"> <img src="assets/sparshscan-failure-lab.png" alt="SparshScan: Failure Lab, 12 of 12 checks pass" width="49%">
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/soumyadeeeepp/mamta-mann"><img src="https://raw.githubusercontent.com/soumyadeeeepp/mamta-mann/main/docs/screenshots/01_story.png" alt="Mamta Mann"></a>
@@ -53,5 +71,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
