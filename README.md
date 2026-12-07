@@ -21,7 +21,7 @@
     <td colspan="2" valign="top">
       <a href="https://github.com/soumyadeeeepp/sparshscan"><img src="assets/sparshscan-banner.svg" alt="SparshScan: leprosy early warning from the face, eyes and a few questions" width="100%"></a>
       <h3><a href="https://github.com/soumyadeeeepp/sparshscan">SparshScan</a> <img src="https://img.shields.io/badge/NEW-0F766E?style=flat-square" alt="New"></h3>
-      <p>A phone-camera check for early signs of leprosy in the face and eyes: an eye that does not close fully, weakness on one side of the face, and thinning outer eyebrows. It asks a few simple questions built on the WHO cardinal signs, in English or Hindi, and gives a Low, Medium or High result with a next step, an owner and a deadline. It runs on the device, never saves a photo, and learns only from results that a doctor has confirmed.</p>
+      <p>A phone-camera check for early signs of leprosy in the face and eyes: an eye that does not close fully, weakness on one side of the face, and thinning outer eyebrows. It asks a few simple questions built on the WHO cardinal signs, in English or Hindi, and gives a Low, Medium or High result with a next step, an owner and a deadline. It runs on the device, never saves a photo, and learns only from results that a doctor has confirmed. Its face checks were tuned and tested on 60 real faces from a public facial palsy dataset.</p>
       <p>
         <a href="https://soumyadeeeepp.github.io/sparshscan/"><img src="https://img.shields.io/badge/Live%20demo-open-0F766E?style=flat-square" alt="Live demo"></a>
         <img src="https://img.shields.io/badge/built%20with-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Built with Claude">
